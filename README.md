@@ -27,9 +27,9 @@ The Random Forest model was subjected to hyperparameter tuning using GridSearchC
 ## Saving
 The trained model, encoder and scaler was saved.
 ## User Interface
-A user interface for this model was created using Streamlit.
+A user interface for this application was created using Streamlit.
 ## Docker Deployment
-The project is containerized using a root DockerFile.
+The project is containerized using a root Dockerfile.
 ### Build the image
 ```bash
 docker build -t gem .
